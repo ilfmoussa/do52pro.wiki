@@ -16,3 +16,6 @@ Right side:
 Left side:
 
 ![left side](https://raw.githubusercontent.com/ilfmoussa/do52pro/refs/heads/main/images/left_side.jpg)
+
+# firmware
+see the usefull link on the right !! (someone did a doc !! yeaah)
